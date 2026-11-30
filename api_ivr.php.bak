@@ -1,0 +1,60 @@
+<?php
+require_once __DIR__ . '/../../sistema-sms/config.php';
+header('Content-Type: application/json; charset=utf-8');
+date_default_timezone_set('America/Guayaquil');
+
+$pdo = getDB();
+$hoy = date('Y-m-d');
+
+// 1. Calcular límite: 2 llamadas por cada chip activo
+$stmt_chips = $pdo->query("SELECT COUNT(*) FROM puertos_config WHERE activo = 1");
+$chips_activos = (int)$stmt_chips->fetchColumn();
+$limite_llamadas = ($chips_activos > 0) ? ($chips_activos * 2) : 2; 
+
+// 2. Consulta blindada: No repite números hoy, ni en el mismo lote
+$sql = "SELECT d.id as detalle_id, d.telefono, d.datos_json, 
+        COALESCE(c.texto_custom, p.texto, 'Hola, le hablamos de COBROSEC.') as texto, 
+        p.voz
+        FROM ivr_detalles d 
+        JOIN ivr_campanas c ON d.campana_id = c.id 
+        LEFT JOIN ivr_plantillas p ON c.plantilla_id = p.id
+        WHERE d.estado = 'pendiente' 
+        AND c.estado = 'ejecutando' 
+        AND d.telefono NOT IN (
+            SELECT telefono FROM ivr_detalles 
+            WHERE estado = 'procesado' AND DATE(fecha_procesado) = ?
+        )
+        GROUP BY d.telefono
+        ORDER BY d.id ASC 
+        LIMIT $limite_llamadas";
+
+$stmt = $pdo->prepare($sql); 
+$stmt->execute([$hoy]);
+$rows = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+if (!$rows) { 
+    die(json_encode(['ok' => false, 'mensaje' => 'No hay números pendientes o todos ya fueron llamados hoy.'])); 
+}
+
+$llamadas = []; $ids = [];
+foreach ($rows as $row) {
+    $texto_final = $row['texto']; 
+    $datos = json_decode($row['datos_json'], true) ?: [];
+    foreach ($datos as $key => $val) { 
+        $val_formateado = mb_convert_case(trim($val), MB_CASE_TITLE, "UTF-8");
+        $texto_final = preg_replace('/\{\s*' . preg_quote($key, '/') . '\s*\}/i', ' ' . $val_formateado . ' ', $texto_final);
+    }
+    $llamadas[] = [
+        'numero' => $row['telefono'], 
+        'texto' => trim(preg_replace('/\s+/', ' ', $texto_final)), 
+        'voz' => $row['voz'], 
+        'id' => $row['detalle_id']
+    ];
+    $ids[] = $row['detalle_id'];
+}
+
+// Marcar como procesados inmediatamente para evitar duplicados
+$ids_string = implode(',', $ids);
+$pdo->exec("UPDATE ivr_detalles SET estado = 'procesado', fecha_procesado = NOW() WHERE id IN ($ids_string)");
+
+echo json_encode(['ok' => true, 'llamadas' => $llamadas]);
