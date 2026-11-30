@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Flujogramas - Sistema SMS COBROSEC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            --cobrosec-blue: #0D2F61;
+            --cobrosec-blue-dark: #081F43;
+            --cobrosec-blue-light: #123B70;
+            --cobrosec-gold: #BD8823;
+            --cobrosec-sky: #EDF2F8;
+            --cobrosec-slate: #637083;
+            --line: #D9E3F0;
+            --success: #1A7A4A;
+            --danger: #9F3E4A;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--cobrosec-sky);
+            padding: 30px;
+            color: #17243A;
+        }
+        .container { max-width: 1300px; margin: 0 auto; }
+
+        .title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .title h1 {
+            font-size: 28px;
+            color: var(--cobrosec-blue);
+            letter-spacing: -0.02em;
+            margin-bottom: 8px;
+        }
+        .title p {
+            font-size: 14px;
+            color: var(--cobrosec-slate);
+        }
+
+        .flujo-section {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 12px rgba(13, 47, 97, 0.06);
+            border: 1px solid var(--line);
+        }
+        .flujo-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 2px solid var(--cobrosec-gold);
+        }
+        .flujo-header .icon {
+            width: 46px;
+            height: 46px;
+            background: linear-gradient(135deg, var(--cobrosec-blue-light), var(--cobrosec-blue-dark));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+        }
+        .flujo-header h2 {
+            font-size: 20px;
+            color: var(--cobrosec-blue);
+            letter-spacing: -0.02em;
+        }
+
+        /* FLUJO HORIZONTAL */
+        .flow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0;
+            padding: 20px 0;
+        }
+
+        .flow-step {
+            background: var(--cobrosec-sky);
+            border: 2px solid var(--cobrosec-blue);
+            border-radius: 12px;
+            padding: 16px 18px;
+            min-width: 140px;
+            text-align: center;
+            position: relative;
+            transition: all 0.2s;
+        }
+        .flow-step:hover {
+            background: white;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(13, 47, 97, 0.1);
+        }
+        .flow-step .step-icon {
+            width: 38px;
+            height: 38px;
+            margin: 0 auto 8px;
+            border-radius: 10px;
+            background: white;
+            color: var(--cobrosec-blue);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+        }
+        .flow-step .step-title {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: var(--cobrosec-blue);
+            line-height: 1.3;
+        }
+        .flow-step .step-desc {
+            font-size: 10.5px;
+            color: var(--cobrosec-slate);
+            margin-top: 4px;
+            line-height: 1.3;
+        }
+
+        .flow-arrow {
+            color: var(--cobrosec-gold);
+            font-size: 20px;
+            padding: 0 10px;
+            flex-shrink: 0;
+        }
+
+        /* FLUJO VERTICAL CON DECISIONES */
+        .flow-vertical {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .v-box {
+            background: var(--cobrosec-sky);
+            border: 2px solid var(--cobrosec-blue);
+            border-radius: 12px;
+            padding: 14px 24px;
+            text-align: center;
+            min-width: 280px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--cobrosec-blue);
+            position: relative;
+        }
+        .v-box.start {
+            background: var(--cobrosec-blue);
+            color: white;
+            border-radius: 30px;
+            min-width: 180px;
+        }
+        .v-box.decision {
+            background: #FEF3E2;
+            border-color: var(--cobrosec-gold);
+            color: #78350F;
+            border-radius: 0;
+            transform: rotate(0);
+            clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+            padding: 30px 40px;
+            min-width: 220px;
+        }
+        .v-box.success {
+            background: #E8F5EE;
+            border-color: var(--success);
+            color: var(--success);
+        }
+        .v-box.danger {
+            background: #FFF3F4;
+            border-color: var(--danger);
+            color: var(--danger);
+        }
+
+        .v-arrow {
+            color: var(--cobrosec-gold);
+            font-size: 18px;
+        }
+
+        .split-row {
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .split-col {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+        .split-label {
+            font-size: 11px;
+            font-weight: 800;
+            color: var(--cobrosec-slate);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            background: white;
+            padding: 3px 10px;
+            border-radius: 5px;
+            border: 1px solid var(--line);
+        }
+
+        /* LEYENDA */
+        .legend {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+            padding: 14px 18px;
+            background: var(--cobrosec-sky);
+            border-radius: 10px;
+            font-size: 12px;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--cobrosec-slate);
+        }
+        .legend-dot {
+            width: 14px;
+            height: 14px;
+            border-radius: 4px;
+        }
+
+        @media (max-width: 768px) {
+            .flow { flex-direction: column; }
+            .flow-arrow { transform: rotate(90deg); }
+        }
+
+        @media print {
+            body { background: white; }
+            .flujo-section { box-shadow: none; page-break-inside: avoid; }
+            * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="title">
+        <h1>📊 Flujogramas de Procesos</h1>
+        <p>Sistema SMS - COBROSEC · Versión 2.0</p>
+    </div>
+
+    <!-- FLUJO 1: ENVÍO DE CAMPAÑA -->
+    <div class="flujo-section">
+        <div class="flujo-header">
+            <div class="icon"><i class="fas fa-paper-plane"></i></div>
+            <h2>1. Flujo de Envío de Campaña</h2>
+        </div>
+
+        <div class="flow">
+            <div class="flow-step">
+                <div class="step-icon"><i class="fas fa-file-csv"></i></div>
+                <div class="step-title">Preparar CSV</div>
+                <div class="step-desc">telefono, nombre, tel_eje</div>
+            </div>
+
+            <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+
+            <div class="flow-step">
+                <div class="step-icon"><i class="fas fa-upload"></i></div>
+                <div class="step-title">Subir CSV</div>
+                <div class="step-desc">en index.php</div>
+            </div>
+
+            <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+
+            <div class="flow-step">
+                <div class="step-icon"><i class="fas fa-edit"></i></div>
+                <div class="step-title">Escribir Mensaje</div>
+                <div class="step-desc">con {variables}</div>
+            </div>
+
+            <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+
+            <div class="flow-step">
+                <div class="step-icon"><i class="fas fa-database"></i></div>
+                <div class="step-title">Crear Campaña</div>
+                <div class="step-desc">Estado: EN COLA</div>
+            </div>
+
+            <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+
+            <div class="flow-step">
+                <div class="step-icon"><i class="fas fa-list"></i></div>
+                <div class="step-title">Ir a Colas</div>
+                <div class="step-desc">Panel de gestión</div>
+            </div>
+
+            <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+
+            <div class="flow-step">
+                <div class="step-icon"><i class="fas fa-play"></i></div>
+                <div class="step-title">Iniciar</div>
+                <div class="step-desc">Click ▶ verde</div>
+            </div>
+        </div>
+
+        <div class="legend">
+            <div class="legend-item"><div class="legend-dot" style="background: #0D2F61;"></div> Paso del flujo</div>
+            <div class="legend-item"><div class="legend-dot" style="background: #BD8823;"></div> Dirección</div>
+        </div>
+    </div>
+
+    <!-- FLUJO 2: PROCESAMIENTO DE COLA -->
+    <div class="flujo-section">
+        <div class="flujo-header">
+            <div class="icon"><i class="fas fa-cogs"></i></div>
+            <h2>2. Flujo de Procesamiento de Cola</h2>
+        </div>
+
+        <div class="flow-vertical">
+            <div class="v-box start">▶ Iniciar Campaña</div>
+            <div class="v-arrow"><i class="fas fa-arrow-down"></i></div>
+
+            <div class="v-box">🔍 Obtener 5 SMS pendientes</div>
+            <div class="v-arrow"><i class="fas fa-arrow-down"></i></div>
+
+            <div class="v-box">🔌 Detectar chip disponible (rotación)</div>
+            <div class="v-arrow"><i class="fas fa-arrow-down"></i></div>
+
+            <div class="v-box">📤 Enviar SMS vía OpenVox</div>
+            <div class="v-arrow"><i class="fas fa-arrow-down"></i></div>
+
+            <div class="v-box decision">¿Envío exitoso?</div>
+
+            <div class="split-row">
+                <div class="split-col">
+                    <div class="split-label">Sí</div>
+                    <div class="v-box success">✅ Marcar como ENVIADO</div>
+                    <div class="v-arrow"><i class="fas fa-arrow-down"></i></div>
+                    <div class="v-box">Actualizar estadísticas</div>
+                </div>
+
+                <div class="split-col">
+                    <div class="split-label">No</div>
+                    <div class="v-box danger">❌ Marcar como FALLIDO</div>
+                    <div class="v-arrow"><i class="fas fa-arrow-down"></i></div>
+                    <div class="v-box">Guardar error en BD</div>
+                </div>
+            </div>
+
+            <div class="v-arrow" style="margin-top: 16px;"><i class="fas fa-arrow-down"></i></div>
+
+            <div class="v-box decision">¿Quedan SMS pendientes?</div>
+
+            <div class="split-row">
+                <div class="split-col">
+                    <div class="split-label">Sí</div>
+                    <div class="v-box">⏱️ Esperar 1.2s</div>
+                    <div class="v-arrow"><i class="fas fa-redo"></i></div>
+                    <div class="v-box" style="font-size: 11.5px;">Volver a obtener 5 SMS</div>
+                </div>
+
+                <div class="split-col">
+                    <div class="split-label">No</div>
+                    <div class="v-box success">🏁 Marcar COMPLETADA</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FLUJO 3: ESCANEO DE PUERTOS -->
+    <div class="flujo-section">
+        <div class="flujo-header">
+            <div class="icon"><i class="fas fa-broadcast-tower"></i></div>
+            <h2>3. Flujo de Escaneo de Puertos</h2>
+        </div>
+
+        <div class="flow">
+            <div class="flow-step">
+                <div class="step-icon"><i class="fas fa-satellite-dish"></i></div>
+                <div class="step-title">Escanear</div>
+                <div class="step-desc">Rango o Todo</div>
+            </div>
+
+            <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+
+            <div class="flow-step">
+                <div class="step-icon"><i class="fas fa-exchange-alt"></i></div>
+                <div class="step-title">Consulta API</div>
+                <div class="step-desc">/sendsms (test)</div>
+            </div>
+
+            <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+
+            <div class="flow-step">
+                <div class="step-icon"><i class="fas fa-search"></i></div>
+                <div class="step-title">Detectar Estado</div>
+                <div class="step-desc">sending / not ready</div>
+            </div>
+
+            <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+
+            <div class="flow-step">
+                <div class="step-icon"><i class="fas fa-database"></i></div>
+                <div class="step-title">Guardar en BD</div>
+                <div class="step-desc">puertos_config</div>
+            </div>
+
+            <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+
+            <div class="flow-step">
+                <div class="step-icon"><i class="fas fa-check-double"></i></div>
+                <div class="step-title">Seleccionar Listos</div>
+                <div class="step-desc">y Guardar</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FLUJO 4: TÚNEL SSH -->
+    <div class="flujo-section">
+        <div class="flujo-header">
+            <div class="icon"><i class="fas fa-shield-alt"></i></div>
+            <h2>4. Auto-Reconexión del Túnel SSH</h2>
+        </div>
+
+        <div class="flow-vertical">
+            <div class="v-box start">⏰ Cada 5 minutos</div>
+            <div class="v-arrow"><i class="fas fa-arrow-down"></i></div>
+
+            <div class="v-box">🔍 Verificar si plink.exe está corriendo</div>
+            <div class="v-arrow"><i class="fas fa-arrow-down"></i></div>
+
+            <div class="v-box decision">¿Túnel activo?</div>
+
+            <div class="split-row">
+                <div class="split-col">
+                    <div class="split-label">Sí</div>
+                    <div class="v-box success">✅ Registrar en log</div>
+                    <div class="v-arrow"><i class="fas fa-arrow-down"></i></div>
+                    <div class="v-box">Esperar 5 min</div>
+                </div>
+
+                <div class="split-col">
+                    <div class="split-label">No</div>
+                    <div class="v-box danger">❌ Túnel caído</div>
+                    <div class="v-arrow"><i class="fas fa-arrow-down"></i></div>
+                    <div class="v-box">🔌 Reconectar plink.exe</div>
+                    <div class="v-arrow"><i class="fas fa-arrow-down"></i></div>
+                    <div class="v-box success">✅ Registrar reconexión</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

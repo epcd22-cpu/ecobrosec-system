@@ -1,0 +1,146 @@
+
+/* ==========================================================
+   FORMATOS GENERALES DEL SISTEMA · V202609151430
+   Archivo maestro de referencia visual reutilizable por cualquier módulo PHP
+   No redefinir estos formatos dentro de cada pantalla salvo
+   una necesidad funcional específica.
+   ========================================================== */
+
+:root{
+  --rrui-ink:#405469;
+  --rrui-title:#465d73;
+  --rrui-muted:#7b8895;
+  --rrui-line:#dfe5ea;
+  --rrui-line-soft:#e8edf2;
+  --rrui-soft:#f8f9fa;
+  --rrui-tab:#f2f5f7;
+  --rrui-blue:#526b82;          /* Gestión de Cobros */
+  --rrui-blue-hover:#435a70;
+  --rrui-icon-bg:#eaf3fb;
+  --rrui-icon:#0f6cbd;
+  --rrui-danger:#a64d55;
+  --rrui-success:#50715e;
+  --rrui-row-h:34px;
+  --rrui-control-h:33px;
+  --rrui-radius:8px;
+}
+
+.rrhh-shell{max-width:1500px;margin:0 auto;padding:0 4px 24px;color:var(--rrui-ink);font-family:"Segoe UI",Arial,sans-serif}
+.rrhh-shell *{box-sizing:border-box}
+
+/* Título común */
+.rrhh-page-title{
+  display:flex!important;align-items:center!important;justify-content:flex-start!important;
+  gap:10px!important;background:#fff!important;border:1px solid #dce5ec!important;
+  border-radius:9px!important;padding:11px 14px!important;margin-bottom:10px!important
+}
+.rrhh-page-icon{
+  width:36px!important;height:36px!important;flex:0 0 36px!important;border:0!important;
+  border-radius:50%!important;background:var(--rrui-icon-bg)!important;color:var(--rrui-icon)!important;
+  display:grid!important;place-items:center!important;font-size:15px!important
+}
+.rrhh-page-title h1{margin:0!important;color:#173a5e!important;font-size:18px!important;font-weight:650!important;line-height:1.15!important}
+.rrhh-page-title p{margin:2px 0 0!important;color:#83919f!important;font-size:10.5px!important}
+
+/* Cuadros */
+.rrui-card,.card{
+  background:#fff;border:1px solid var(--rrui-line);border-radius:9px;padding:11px 12px;margin-bottom:11px;
+  box-shadow:0 2px 7px rgba(48,65,82,.025)
+}
+
+/* Campos */
+.rrui-field label,.rrhh-shell label{
+  display:block;margin-bottom:3px;color:#6b7987;font-size:9px;font-weight:700;
+  text-transform:uppercase;letter-spacing:.02em
+}
+.rrui-input,.rrui-select,.rrhh-shell input,.rrhh-shell select,.rrhh-shell textarea{
+  width:100%;height:var(--rrui-control-h);min-height:var(--rrui-control-h);
+  padding:6px 8px;border:1px solid #d4dde5;border-radius:7px;background:#fff;
+  color:var(--rrui-ink);font:11px "Segoe UI",Arial,sans-serif
+}
+.rrhh-shell textarea{height:auto;min-height:68px}
+.rrui-readonly,.rrhh-shell input[readonly]{background:#f5f7f9!important;color:#6f7d89!important}
+
+/* Botón Gestión de Cobros */
+.rrui-btn,.rrhh-shell .rrui-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  min-height:34px;height:34px;padding:0 12px;border:1px solid #d7dfe6;border-radius:8px;
+  background:#fff;color:var(--rrui-blue);font:600 11px "Segoe UI",Arial,sans-serif;
+  text-decoration:none;cursor:pointer
+}
+.rrui-btn:hover{background:#f4f7f9}
+.rrui-btn.primary{border-color:var(--rrui-blue);background:var(--rrui-blue);color:#fff}
+.rrui-btn.primary:hover{border-color:var(--rrui-blue-hover);background:var(--rrui-blue-hover)}
+.rrui-btn.danger{border-color:#e5c8cb;color:var(--rrui-danger);background:#fff}
+.rrui-btn.icon{width:30px;min-width:30px;height:30px;min-height:30px;padding:0;border-radius:7px}
+.rrui-btn:disabled{opacity:.45;cursor:not-allowed}
+
+/* Pestañas */
+.rrui-tabs{
+  display:flex;gap:5px;margin:0 0 11px;padding:4px;border:1px solid #dde4e9;
+  border-radius:9px;background:var(--rrui-tab);width:max-content;max-width:100%;overflow-x:auto
+}
+.rrui-tab{
+  white-space:nowrap;padding:7px 12px;border-radius:7px;color:#6c7c8b;
+  font-size:11px;font-weight:700;text-decoration:none
+}
+.rrui-tab.active{background:#fff;color:var(--rrui-title);box-shadow:0 1px 5px rgba(48,65,82,.12)}
+
+/* Filtros */
+.rrui-filter{
+  display:flex;align-items:flex-end;gap:9px;flex-wrap:wrap;margin-bottom:11px;
+  padding:10px 11px;border:1px solid #e0e5e9;border-radius:9px;background:#f8f9fa
+}
+.rrui-filter .rrui-field{min-width:135px}
+.rrui-filter .wide{min-width:205px;flex:1 1 205px}
+
+/* Tabla */
+.rrui-table,.rrhh-table{width:100%;border-collapse:collapse;font-size:10.5px}
+.rrui-table th,.rrui-table td,.rrhh-table th,.rrhh-table td{
+  padding:6px 8px!important;border-bottom:1px solid var(--rrui-line-soft);text-align:left;vertical-align:middle
+}
+.rrui-table th,.rrhh-table th{
+  color:#66778b!important;background:#f6f8fa!important;font-size:9px!important;
+  font-weight:700;text-transform:uppercase;white-space:nowrap
+}
+.rrui-table tbody tr,.rrhh-table tbody tr{min-height:var(--rrui-row-h)}
+.rrui-table tbody tr:hover,.rrhh-table tbody tr:hover{background:#fbfcfd}
+
+/* Estados */
+.rrui-state{display:inline-flex;align-items:center;gap:5px;color:#81909e;font-size:9.5px;white-space:nowrap}
+.rrui-state .dot{width:6px;height:6px;border-radius:50%;background:#9aa6b1}
+.rrui-state.saving .dot{background:#c58b1a}
+.rrui-state.saved .dot{background:var(--rrui-success)}
+.rrui-state.error{color:var(--rrui-danger)}.rrui-state.error .dot{background:var(--rrui-danger)}
+
+/* Identidad de empleado */
+.rrui-person{line-height:1.15}
+.rrui-person strong{display:block;color:#465d73;font-size:11px;font-weight:650}
+.rrui-person span{display:block;margin-top:2px;color:#8793a0;font-size:9.5px}
+
+/* Modal */
+.rrui-modal{display:none;position:fixed;inset:0;z-index:5000;align-items:center;justify-content:center;background:rgba(31,48,64,.34)}
+.rrui-modal.open{display:flex}
+.rrui-dialog{width:min(620px,94vw);padding:14px;border:1px solid var(--rrui-line);border-radius:10px;background:#fff;box-shadow:0 18px 50px rgba(31,48,64,.2)}
+.rrui-dialog h3{margin:0 0 11px;color:#465d73;font-size:15px}
+.rrui-dialog-foot{display:flex;justify-content:flex-end;gap:6px;margin-top:12px}
+
+@media(max-width:800px){
+  .rrui-tabs{width:100%}
+  .rrui-filter .rrui-field,.rrui-filter .wide{min-width:100%;flex:1 1 100%}
+}
+
+
+/* ==========================================================
+   ALIAS GENERALES
+   Usar estas clases en módulos nuevos.
+   Las clases rrui-* quedan solo por compatibilidad con RRHH.
+   ========================================================== */
+.ui-card{background:#fff;border:1px solid var(--rrui-line);border-radius:9px;padding:11px 12px;margin-bottom:11px;box-shadow:0 2px 7px rgba(48,65,82,.025)}
+.ui-tabs{display:flex;gap:5px;margin:0 0 11px;padding:4px;border:1px solid #dde4e9;border-radius:9px;background:var(--rrui-tab);width:max-content;max-width:100%;overflow-x:auto}
+.ui-tab{white-space:nowrap;padding:7px 12px;border-radius:7px;color:#6c7c8b;font-size:11px;font-weight:700;text-decoration:none}
+.ui-tab.active{background:#fff;color:var(--rrui-title);box-shadow:0 1px 5px rgba(48,65,82,.12)}
+.ui-filter{display:flex;align-items:flex-end;gap:9px;flex-wrap:wrap;margin-bottom:11px;padding:10px 11px;border:1px solid #e0e5e9;border-radius:9px;background:#f8f9fa}
+.ui-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;height:34px;padding:0 12px;border:1px solid #d7dfe6;border-radius:8px;background:#fff;color:var(--rrui-blue);font:600 11px "Segoe UI",Arial,sans-serif;text-decoration:none;cursor:pointer}
+.ui-btn:hover{background:#f4f7f9}.ui-btn.primary{border-color:var(--rrui-blue);background:var(--rrui-blue);color:#fff}.ui-btn.primary:hover{border-color:var(--rrui-blue-hover);background:var(--rrui-blue-hover)}
+.ui-table{width:100%;border-collapse:collapse;font-size:10.5px}.ui-table th,.ui-table td{padding:6px 8px;border-bottom:1px solid var(--rrui-line-soft);text-align:left;vertical-align:middle}.ui-table th{color:#66778b;background:#f6f8fa;font-size:9px;font-weight:700;text-transform:uppercase;white-space:nowrap}
