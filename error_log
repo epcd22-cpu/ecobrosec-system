@@ -1,0 +1,324 @@
+[07-Aug-2026 21:32:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/cobrosec/public_html/rem_system/empleados.php:8
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(8): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 8
+[07-Aug-2026 21:32:41 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/cobrosec/public_html/rem_system/empleados.php:8
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(8): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 8
+[07-Aug-2026 22:14:23 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'Cobros*001'@'cp20.intodomain.com' (using password: YES) in /home/cobrosec/public_html/rem_system/empleados.php:10
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(10): mysqli->__construct('cobrosec.ec', 'Cobros*001', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 10
+[07-Aug-2026 22:14:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'Cobros*001'@'cp20.intodomain.com' (using password: YES) in /home/cobrosec/public_html/rem_system/empleados.php:10
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(10): mysqli->__construct('cobrosec.ec', 'Cobros*001', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 10
+[07-Aug-2026 22:14:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'Cobros*001'@'cp20.intodomain.com' (using password: YES) in /home/cobrosec/public_html/rem_system/empleados.php:10
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(10): mysqli->__construct('cobrosec.ec', 'Cobros*001', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 10
+[08-Aug-2026 11:58:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'Cobros*001'@'cp20.intodomain.com' (using password: YES) in /home/cobrosec/public_html/rem_system/empleados.php:10
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(10): mysqli->__construct('cobrosec.ec', 'Cobros*001', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 10
+[08-Aug-2026 13:29:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'Cobros*001'@'cp20.intodomain.com' (using password: YES) in /home/cobrosec/public_html/rem_system/empleados.php:10
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(10): mysqli->__construct('cobrosec.ec', 'Cobros*001', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 10
+[08-Aug-2026 13:29:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'Cobros*001'@'cp20.intodomain.com' (using password: YES) in /home/cobrosec/public_html/rem_system/empleados.php:10
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(10): mysqli->__construct('cobrosec.ec', 'Cobros*001', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 10
+[08-Aug-2026 13:31:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/cobrosec/public_html/rem_system/check.php:55
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/check.php(55): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/check.php on line 55
+[08-Aug-2026 13:31:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'Cobros*001'@'cp20.intodomain.com' (using password: YES) in /home/cobrosec/public_html/rem_system/empleados.php:10
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(10): mysqli->__construct('cobrosec.ec', 'Cobros*001', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 10
+[08-Aug-2026 13:33:19 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/cobrosec/public_html/rem_system/check.php:55
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/check.php(55): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/check.php on line 55
+[08-Aug-2026 13:33:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'Cobros*001'@'cp20.intodomain.com' (using password: YES) in /home/cobrosec/public_html/rem_system/empleados.php:10
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(10): mysqli->__construct('cobrosec.ec', 'Cobros*001', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 10
+[08-Aug-2026 13:38:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cobrosec_admin'@'localhost' to database 'cobrosec_db' in /home/cobrosec/public_html/rem_system/empleados.php:11
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(11): mysqli->__construct('localhost', 'cobrosec_admin', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 11
+[08-Aug-2026 13:38:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cobrosec_admin'@'localhost' to database 'cobrosec_db' in /home/cobrosec/public_html/rem_system/empleados.php:11
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(11): mysqli->__construct('localhost', 'cobrosec_admin', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 11
+[08-Aug-2026 13:38:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cobrosec_admin'@'localhost' to database 'cobrosec_db' in /home/cobrosec/public_html/rem_system/empleados.php:11
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(11): mysqli->__construct('localhost', 'cobrosec_admin', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 11
+[08-Aug-2026 13:38:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cobrosec_admin'@'localhost' to database 'cobrosec_db' in /home/cobrosec/public_html/rem_system/empleados.php:11
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(11): mysqli->__construct('localhost', 'cobrosec_admin', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 11
+[08-Aug-2026 13:38:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cobrosec_admin'@'localhost' to database 'cobrosec_db' in /home/cobrosec/public_html/rem_system/empleados.php:11
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(11): mysqli->__construct('localhost', 'cobrosec_admin', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 11
+[08-Aug-2026 13:38:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cobrosec_admin'@'localhost' to database 'cobrosec_db' in /home/cobrosec/public_html/rem_system/empleados.php:11
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(11): mysqli->__construct('localhost', 'cobrosec_admin', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 11
+[08-Aug-2026 13:38:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cobrosec_admin'@'localhost' to database 'cobrosec_db' in /home/cobrosec/public_html/rem_system/empleados.php:11
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(11): mysqli->__construct('localhost', 'cobrosec_admin', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 11
+[08-Aug-2026 13:38:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cobrosec_admin'@'localhost' to database 'cobrosec_db' in /home/cobrosec/public_html/rem_system/empleados.php:11
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(11): mysqli->__construct('localhost', 'cobrosec_admin', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 11
+[08-Aug-2026 13:38:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cobrosec_admin'@'localhost' to database 'cobrosec_db' in /home/cobrosec/public_html/rem_system/empleados.php:11
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(11): mysqli->__construct('localhost', 'cobrosec_admin', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 11
+[08-Aug-2026 13:38:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cobrosec_admin'@'localhost' to database 'cobrosec_db' in /home/cobrosec/public_html/rem_system/empleados.php:11
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(11): mysqli->__construct('localhost', 'cobrosec_admin', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 11
+[08-Aug-2026 13:38:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cobrosec_admin'@'localhost' to database 'cobrosec_db' in /home/cobrosec/public_html/rem_system/empleados.php:11
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(11): mysqli->__construct('localhost', 'cobrosec_admin', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 11
+[08-Aug-2026 13:39:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cobrosec_admin'@'localhost' (using password: YES) in /home/cobrosec/public_html/rem_system/test.php:7
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/test.php(7): mysqli->__construct('localhost', 'cobrosec_admin', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/test.php on line 7
+[08-Aug-2026 13:40:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/cobrosec/public_html/rem_system/check.php:55
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/check.php(55): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/check.php on line 55
+[08-Aug-2026 13:40:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cobrosec_admin'@'localhost' (using password: YES) in /home/cobrosec/public_html/rem_system/test.php:7
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/test.php(7): mysqli->__construct('localhost', 'cobrosec_admin', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/test.php on line 7
+[08-Aug-2026 13:42:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/cobrosec/public_html/rem_system/check.php:55
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/check.php(55): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/check.php on line 55
+[08-Aug-2026 13:45:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cobrosec_admin'@'localhost' to database 'cobrosec_db' in /home/cobrosec/public_html/rem_system/empleados.php:11
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(11): mysqli->__construct('localhost', 'cobrosec_admin', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 11
+[08-Aug-2026 13:45:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'cobrosec_admin'@'localhost' to database 'cobrosec_db' in /home/cobrosec/public_html/rem_system/empleados.php:11
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/empleados.php(11): mysqli->__construct('localhost', 'cobrosec_admin', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 11
+[08-Aug-2026 13:54:37 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/cobrosec/public_html/rem_system/check.php:55
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/check.php(55): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'cobrosec_db')
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/check.php on line 55
+[12-Aug-2026 22:14:17 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'd.id_remitente' in 'ON' in /home/cobrosec/public_html/rem_system/procesar_envio_backend.php:71
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/procesar_envio_backend.php(71): PDOStatement->execute()
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/procesar_envio_backend.php on line 71
+[12-Aug-2026 22:14:27 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'd.id_remitente' in 'ON' in /home/cobrosec/public_html/rem_system/procesar_envio_backend.php:71
+Stack trace:
+#0 /home/cobrosec/public_html/rem_system/procesar_envio_backend.php(71): PDOStatement->execute()
+#1 {main}
+  thrown in /home/cobrosec/public_html/rem_system/procesar_envio_backend.php on line 71
+[18-Aug-2026 17:42:06 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/rem_system/correo/config/mail_config.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 15
+[18-Aug-2026 17:42:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/rem_system/correo/config/mail_config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 15
+[18-Aug-2026 17:42:07 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/rem_system/correo/config/mail_config.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 15
+[18-Aug-2026 17:42:07 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/rem_system/correo/config/mail_config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 15
+[18-Aug-2026 17:42:09 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/rem_system/correo/config/mail_config.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 15
+[18-Aug-2026 17:42:09 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/rem_system/correo/config/mail_config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 15
+[18-Aug-2026 17:55:51 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/../config/mail_config.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 9
+[18-Aug-2026 17:55:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/../config/mail_config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 9
+[18-Aug-2026 17:55:52 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/../config/mail_config.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 9
+[18-Aug-2026 17:55:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/../config/mail_config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 9
+[18-Aug-2026 17:55:58 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/../config/mail_config.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 9
+[18-Aug-2026 17:55:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/../config/mail_config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 9
+[18-Aug-2026 17:56:27 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/../config/mail_config.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 9
+[18-Aug-2026 17:56:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/../config/mail_config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 9
+[18-Aug-2026 17:56:29 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/../config/mail_config.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 9
+[18-Aug-2026 17:56:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/../config/mail_config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 9
+[18-Aug-2026 17:56:57 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/../config/mail_config.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 9
+[18-Aug-2026 17:56:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/../config/mail_config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 9
+[18-Aug-2026 20:01:37 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in /home/cobrosec/public_html/rem_system/test_final.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/test_final.php on line 11
+[25-Sep-2026 03:21:37 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/menu.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:21:37 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/menu.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:215
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:21:39 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/menu.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:21:39 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/menu.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:215
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:21:40 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/menu.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:21:40 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/menu.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:215
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:21:40 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/menu.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:21:40 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/menu.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:215
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:25:42 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/menu.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:25:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/menu.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:215
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:25:56 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/menu.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:25:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/menu.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:215
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:25:57 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/menu.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:25:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/menu.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:215
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:25:57 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/menu.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:25:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/menu.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:215
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:28:50 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 9
+[25-Sep-2026 03:29:53 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/menu.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:29:53 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/menu.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:215
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:30:09 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 9
+[25-Sep-2026 03:32:02 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 9
+[25-Sep-2026 03:32:03 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 9
+[25-Sep-2026 03:32:04 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 9
+[25-Sep-2026 03:32:05 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 9
+[25-Sep-2026 03:32:05 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 9
+[25-Sep-2026 03:32:05 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 9
+[25-Sep-2026 03:32:52 UTC] PHP Warning:  require_once(/home/cobrosec/public_html/rem_system/menu.php): Failed to open stream: No such file or directory in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[25-Sep-2026 03:32:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/cobrosec/public_html/rem_system/menu.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/cobrosec/public_html/rem_system/empleados.php:215
+Stack trace:
+#0 {main}
+  thrown in /home/cobrosec/public_html/rem_system/empleados.php on line 215
+[28-Sep-2026 17:35:16 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:238) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 17:35:30 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:238) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 17:59:50 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:238) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:06:02 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:238) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:10:23 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:238) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:12:35 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:238) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:17 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:18 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:19 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:19 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:20 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:20 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:20 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:21 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:21 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:21 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:22 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:22 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:22 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:22 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:23 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:23 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:23 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:23 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:24 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:24 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:24 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:27 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:27 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:27 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:29 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:29 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 18:16:29 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 19:59:06 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 20:56:00 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 21:17:43 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 21:17:46 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 21:17:46 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 21:17:46 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 21:46:36 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 21:46:37 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 21:46:37 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[28-Sep-2026 21:46:37 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[29-Sep-2026 02:43:16 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[29-Sep-2026 02:44:06 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
+[29-Sep-2026 02:56:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/cobrosec/public_html/rem_system/empleados.php:270) in /home/cobrosec/public_html/rem_system/sistema-sms/menu.php on line 48
